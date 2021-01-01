@@ -4,25 +4,20 @@ Please follow the instructions for your operating system:
 
 <table>
 <tr><th>MacOS</th><th>Windows</th><th>Linux (all flavors)</th></tr>
-<tr><td>
-<p>We provide a Apple Disk Image installer.</p>
+<tr><td><p>We provide a Apple Disk Image installer.</p>
 <ol>
 <li>Download <tt>Belki-*.dmg</tt> <a href="https://github.com/phys2/belki/releases/latest">from here</a></li>
 <li>Double-click on the file to open it</li>
 <li>Use drag &amp; drop to copy the application to your Applications folder</li>
 </ol>
 </td>
-<td>
-<p>We provide a portable executable (runs without installer).</p>
+<td><p>We provide a portable executable (runs without installer).</p>
 <ol>
 <li>Download <tt>Belki-*-Windows.zip</tt> <a href="https://github.com/phys2/belki/releases/latest">from here</a></li>
 <li>Extract <i>belki.exe</i> from the archive to a convenient location</li>
 </ol>
 </td>
-<td>
-<p>We provide a Flatpak bundle.
-Ensure Flatpak is installed on your system (<a href="https://flatpak.org/setup/">Quick Setup</a>).
-</p>
+<td><p>We provide a Flatpak bundle. Ensure Flatpak is installed on your system (<a href="https://flatpak.org/setup/">Quick Setup</a>).</p>
 <ol>
 <li>Download <tt>Belki-*.flatpak</tt> <a href="https://github.com/phys2/belki/releases/latest">from here</a></li>
 <li>Double-click the file to open in your software catalogue and press install, <i>or</i>
