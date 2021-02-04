@@ -1,36 +1,35 @@
 # Getting and running Belki
 
-Please follow the instructions for your operating system:
+Please follow the instructions for your operating system.
 
-<table>
-<tr><th>MacOS</th><th>Windows</th><th>Linux (all flavors)</th></tr>
-<tr><td><p>We provide a Apple Disk Image installer.</p>
-<ol>
-<li>Download <tt>Belki-*.dmg</tt> <a href="https://github.com/phys2/belki/releases/latest">from here</a></li>
-<li>Double-click on the file to open it</li>
-<li>Use drag &amp; drop to copy the application to your Applications folder</li>
-</ol>
-</td>
-<td><p>We provide a portable executable (runs without installer).</p>
-<ol>
-<li>Download <tt>Belki-*-Windows.zip</tt> <a href="https://github.com/phys2/belki/releases/latest">from here</a></li>
-<li>Extract <i>belki.exe</i> from the archive to a convenient location</li>
-</ol>
-</td>
-<td><p>We provide a Flatpak bundle. Ensure Flatpak is installed on your system (<a href="https://flatpak.org/setup/">Quick Setup</a>).</p>
-<ol>
-<li>Download <tt>Belki-*.flatpak</tt> <a href="https://github.com/phys2/belki/releases/latest">from here</a></li>
-<li>Double-click the file to open in your software catalogue and press install, <i>or</i>
-<br>call <tt>flatpak install Belki-*.flatpak</tt> in the terminal</li>
-</ol>
-</td>
-</tr>
-<tr>
-<td>Run <i>Belki</i> from the Finder/Applications</td>
-<td>Run <i>belki.exe</i> (double-click)</td>
-<td>Run <i>Belki</i> from your application menu, <i>or</i><br>call <tt>flatpak run de.uni_freiburg.Belki</tt></td>
-</tr>
-</table>
+## MacOS 10.13 or newer
+
+We provide a Apple Disk Image installer.
+
+1. Download **`Belki-*.dmg`** [from here](https://github.com/phys2/belki/releases/latest)
+2. Double-click on the file to open it
+3. Use drag &amp; drop to copy the application to your Applications folder
+
+Now run Belki from the Finder/Applications.
+
+## Windows 7 or newer
+
+We provide a portable executable that runs without installation.
+
+1. Download **`Belki-*-Windows.zip`** [from here](https://github.com/phys2/belki/releases/latest)
+2. Extract `belki.exe` from the archive to a convenient location
+
+Now run `belki.exe` (double-click) from there.
+
+## Linux (any variant)
+
+We provide a Flatpak bundle.
+
+1. Ensure Flatpak is installed on your system (see [Flatpak's Quick Setup page](https://flatpak.org/setup/)).
+2. Download **`Belki-*.flatpak`** [from here](https://github.com/phys2/belki/releases/latest)
+3. Double-click the file to open in your software catalogue and press install, _or_ run `flatpak install Belki-*.flatpak` in a terminal
+
+Now run _Belki_ from your application menu, _or_ run `flatpak run de.uni_freiburg.Belki` in a terminal.
 
 # Loading a dataset or project
 
